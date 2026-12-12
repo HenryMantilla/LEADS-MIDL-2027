@@ -1,0 +1,36 @@
+# Data, caches, checkpoints and results: rebuilt by scripts/ (raw data under data/ or $*_ROOT)
+data/
+cache/
+checkpoints/
+wandb/
+benchmarks/**
+!benchmarks/**/
+!benchmarks/**/*.py
+!benchmarks/merl_splits/SHA256SUMS
+*.pt
+*.pth
+*.npy
+*.npz
+
+# External code and environments (setup: README)
+third_party/
+.venv/
+venv/
+
+# Local material, never published (cluster jobs, notes, diagnostics, editor settings)
+ablations/
+extras/
+docs/
+diagnostics/
+.vscode/
+.claude/settings.local.json
+
+# Python and OS files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.env
+.DS_Store
